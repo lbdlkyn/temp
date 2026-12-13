@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Направления — Темп</title>
+  <meta name="description" content="Фитнес-клуб Темп у метро Динамо в Москве. Тренажёрный зал, йога, пилатес и бассейн. Расписание и запись на пробное занятие.">
+  <link rel="icon" href="data:,">
+  <script>try { if (localStorage.getItem('temp.theme') === 'dark') document.documentElement.dataset.theme = 'dark'; } catch {}</script>
+  <link rel="preload" href="assets/cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="club.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body data-page="directions">
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute"><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol><symbol id="i-ne" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol><symbol id="i-left" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></symbol><symbol id="i-back" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></symbol><symbol id="i-next" viewBox="0 0 24 24"><path d="m10 6 6 6-6 6"/></symbol><symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.9 13A9 9 0 0 1 11 3.1a9 9 0 1 0 9.9 9.9Z"/></symbol><symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.3"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42m-11.3 11.3-1.42 1.42"/></symbol><symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 21c0-4.1 3.3-6.5 7.5-6.5s7.5 2.4 7.5 6.5"/></symbol><symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7.5 3v4m9-4v4M3 10h18m-13.5 4h.3m4.2 0h.3m4.2 0h.3m-9.3 3.5h.3m4.2 0h.3"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5.3-6 10-7.5 11.2a.8.8 0 0 1-1 0C10 20 4 15.3 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol><symbol id="i-contactless" viewBox="0 0 24 24"><path d="M5 10c.9 1.4.9 2.6 0 4m4-7c2 3.2 2 6.8 0 10m4-12c3.1 4.6 3.1 9.4 0 14m4-16c4 5.9 4 12.1 0 18"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol><symbol id="i-gym" viewBox="0 0 24 24"><g transform="rotate(-40 12 12)"><path d="M8 10.5h8m-8 3h8M2.5 9v6m19-6v6"/><rect x="4.5" y="6" width="3.5" height="12" rx="1"/><rect x="16" y="6" width="3.5" height="12" rx="1"/></g></symbol><symbol id="i-studio" viewBox="0 0 24 24"><path d="M12 18c-5.8-4.6-5.1-9.5 0-15 5.1 5.5 5.8 10.4 0 15ZM8.1 10.7C6.5 9.3 4.6 8.5 2 8.4 2.4 16 5.4 20 12 20s9.6-4 10-11.6c-2.6.1-4.5.9-6.1 2.3"/></symbol><symbol id="i-pool" viewBox="0 0 24 24"><path d="M2 6q2.5 2.7 5 0t5 0 5 0 5 0M2 12q2.5 2.7 5 0t5 0 5 0 5 0M2 18q2.5 2.7 5 0t5 0 5 0 5 0"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol><symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.3"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-edit" viewBox="0 0 24 24"><path d="M13 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8M17 3a2.8 2.8 0 0 1 4 4L11 17l-5 1 1-5Z"/></symbol></svg>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="site-header wrap">
+    <a class="brand" href="index.html" aria-label="Темп — главная"><i></i>темп</a>
+    <nav id="nav" aria-label="Основное меню"><a href="directions.html" aria-current="page">Направления</a><a href="schedule.html">Расписание</a><a href="plans.html">Абонементы</a><a href="club.html">О клубе</a></nav>
+    <div class="tools">
+      <button id="theme" class="round" type="button" aria-label="Сменить тему"><svg class="icon" aria-hidden="true"><use href="#i-moon"></use></svg><svg class="icon" aria-hidden="true"><use href="#i-sun"></use></svg></button>
+      <a class="btn account" href="pass.html"><svg class="icon" aria-hidden="true"><use href="#i-user"></use></svg><span>Моя запись</span></a>
+      <button class="round" type="button" aria-label="Открыть меню" id="hamburger" aria-controls="nav" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-menu"></use></svg><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button>
+    </div>
+  </header>
+  <main class="wrap" id="main" tabindex="-1"><noscript>Включите JavaScript, чтобы посмотреть занятия и выбрать время.</noscript></main>
+  <footer>
+    <div class="wrap">
+      <div class="footer-top"><a class="brand" href="index.html" aria-label="Темп — главная"><i></i>темп</a><nav aria-label="Разделы сайта"><a href="directions.html" aria-current="page">Направления</a><a href="schedule.html">Расписание</a><a href="plans.html">Абонементы</a><a href="club.html">О клубе</a></nav><a href="pass.html">Моя запись <svg class="icon" aria-hidden="true"><use href="#i-ne"></use></svg></a></div>
+      <div class="footer-bottom"><span>© Темп · Вымышленный фитнес-клуб</span><span>Москва, м. Динамо · Ежедневно с 7:00 до 23:00</span></div>
+    </div>
+  </footer>
+</body>
+</html>
